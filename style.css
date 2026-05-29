@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+section{
+    width: 300px;
+    padding: 20px;
+    border: 3px solid black;
+    margin: 40px;
+    margin-left: 460px;
+    background-color: lightblue;
+}
+
+h2{
+    font-size: 25px;
+    padding: 5px;
+}
+
+button {
+    margin-left: 70px;
+    margin-top: 20px;  
+}
+
+button:hover{
+    color: aqua;
+}
