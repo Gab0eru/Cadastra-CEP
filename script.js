@@ -3,6 +3,11 @@ document.getElementById("cep").addEventListener("blur", (evento)=> {
     const elemento = evento.target;
     const cepInformado = evento.target.value;
 
+     function salvar(){
+        localStorage.setItem('cepSave', cepInformado);
+        localStorage.getItem('cepSave');
+        }
+
     //validar o CEP
     if(!(cepInformado.length === 8))
         return;
@@ -22,6 +27,7 @@ document.getElementById("cep").addEventListener("blur", (evento)=> {
             }
         })
         .catch(error => console.error("Erro ao buscar o CEP", error ));
-    
+        
+       
 });
 
